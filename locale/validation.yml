@@ -16,6 +16,8 @@ validation:
   boolean: ':attribute 필드는 참 또는 거짓이어야 합니다.'
   distinct: ':attribute 필드에 중복된 값이 있습니다.'
   exists: '선택한 :attribute이(가) 잘못되었습니다.'
+  file_too_large: ':attribute이(가) 너무 큽니다.'
+  file_upload_failed: ':attribute을(를) 업로드하지 못했습니다.'
   filled: ':attribute 필드에는 값을 입력해야 합니다.'
   in: '선택한 :attribute이(가) 유효하지 않습니다.'
   not_in: '선택한 :attribute이(가) 유효하지 않습니다.'
